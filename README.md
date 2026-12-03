@@ -41,3 +41,4 @@ library.
   inputs, then **Run alignment**.
 * In Lab 1, after retrieving a protein, **Use as Sequence 1 / 2** sends it
   straight to Lab 2 (also available from the *From Lab 1* dropdown there).
+  SSH commit signing test
