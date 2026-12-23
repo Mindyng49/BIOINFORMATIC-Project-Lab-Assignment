@@ -1,0 +1,6 @@
+streamlit>=1.40,<2
+biopython>=1.84
+pandas>=2.2
+matplotlib>=3.8
+networkx>=3.3
+pytest>=8.0
